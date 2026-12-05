@@ -1,0 +1,9 @@
+CUANDO TENGAS EL VIDEO:
+
+1. Exporta el video en MP4 (H.264).
+2. Copia el archivo en esta carpeta con este nombre exacto: nuestro-dia.mp4
+3. Sube la carpeta videos junto con el resto del proyecto a GitHub.
+4. La página detectará el MP4 y mostrará el reproductor automáticamente.
+
+Si el MP4 supera el límite de GitHub, súbelo a YouTube como “No listado”.
+Después abre script.js y pega el enlace en VLOG_YOUTUBE_URL. No cambies el HTML.

@@ -1,0 +1,14 @@
+Coloca tus fotografías en esta carpeta con estos nombres exactos:
+
+portada.jpg
+recuerdo-01.jpg
+recuerdo-02.jpg
+recuerdo-03.jpg
+recuerdo-04.jpg
+recuerdo-05.jpg
+recuerdo-06.jpg
+
+La galería muestra las seis fotos a la vez, en una cuadrícula. Ya no necesita flechas ni desplazamiento lateral.
+
+Si tus imágenes son PNG o WEBP, puedes cambiar la extensión tanto en index.html como en los nombres de esta lista.
+Los marcos de muestra permanecerán visibles hasta que cada fotografía esté en su sitio.
