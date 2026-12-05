@@ -1,2 +1,0 @@
-Opcional: aquí puedes colocar un audio tuyo si luego decides grabar un pequeño mensaje.
-Esta versión inicial no reproduce audio automáticamente.
