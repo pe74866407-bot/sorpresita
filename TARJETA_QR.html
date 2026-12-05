@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarjeta QR · Un capítulo contigo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#edf5ef;color:#17343b;font-family:"DM Sans",sans-serif;display:grid;place-items:center;padding:25px}.workspace{width:min(720px,100%);display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.instructions{font-size:13px;line-height:1.7;color:#526b70}.instructions h1{font:40px/1.05 "DM Serif Display",serif;color:#173b46}.instructions input{width:100%;padding:13px;border:1px solid #c8ddd5;border-radius:10px;margin:8px 0 12px;font:12px "DM Sans",sans-serif}.instructions button{border:0;border-radius:99px;background:#173f49;color:white;padding:13px 19px;font-weight:800;font-size:10px;letter-spacing:.8px;cursor:pointer}.card{position:relative;min-height:450px;padding:34px 25px;border-radius:24px;background:#f8fff5;box-shadow:0 22px 50px rgba(31,73,75,.14);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:space-between;overflow:hidden}.card:before{content:"";position:absolute;inset:11px;border:1px solid #c9ddd3;border-radius:17px;pointer-events:none}.kicker{font-size:8px;font-weight:800;letter-spacing:1.7px;color:#65827a}.card h2{font:37px/1.02 "DM Serif Display",serif;margin:17px 0 8px;color:#173b46}.card h2 em{color:#df5b43}.card p{font:italic 13px "DM Serif Display",serif;color:#5d7775;margin:0}.qrbox{width:188px;height:188px;padding:10px;border:1px solid #c8ddd5;border-radius:15px;background:white;display:grid;place-items:center;margin:20px auto}.qrbox img{max-width:100%;height:auto}.qr-placeholder{color:#64847d;font-size:10px;line-height:1.5}.card-bottom{font-size:8px;font-weight:800;letter-spacing:1.5px;color:#5f8279}.rose{position:absolute;width:57px;right:12px;top:78px;opacity:.85}.print-button{margin-top:15px;background:#df5b43!important}@media(max-width:620px){.workspace{grid-template-columns:1fr}.card{min-height:420px;max-width:360px;margin:auto;width:100%}}@media print{body{background:white;padding:0}.workspace{display:block;width:100%}.instructions{display:none}.card{width:10cm;height:14cm;min-height:0;margin:auto;box-shadow:none;border:1px solid #c8ddd5;border-radius:10px;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="workspace">
+  <div class="instructions">
+    <h1>Tu tarjeta<br><em>con QR.</em></h1>
+    <p>Primero publica la página con GitHub Pages. Después pega aquí la dirección definitiva y genera el código QR.</p>
+    <label for="siteUrl"><strong>Enlace de tu página</strong></label>
+    <input id="siteUrl" type="url" placeholder="https://usuario.github.io/repositorio/">
+    <button id="makeQR" type="button">GENERAR MI QR</button>
+    <button class="print-button" id="printCard" type="button">IMPRIMIR TARJETA</button>
+    <p id="status" aria-live="polite"></p>
+  </div>
+  <article class="card">
+    <span class="kicker">UN DETALLE HECHO PARA TI</span>
+    <div><h2>Hay algo<br><em>que quiero compartir.</em></h2><p>Escanea y abre este pequeño recuerdo ♡</p></div>
+    <div class="qrbox" id="qrBox"><span class="qr-placeholder">Tu código QR aparecerá aquí<br>cuando publiques la página</span></div>
+    <span class="card-bottom">CON CARIÑO, PEDRO · 05.12.26</span>
+    <img class="rose" src="assets/qr-rose.svg" alt="">
+  </article>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const input=document.getElementById('siteUrl');
+const box=document.getElementById('qrBox');
+const status=document.getElementById('status');
+document.getElementById('makeQR').addEventListener('click',()=>{
+  let url;
+  try{url=new URL(input.value.trim());}catch(e){status.textContent='Pega primero el enlace completo de GitHub Pages.';return;}
+  if(url.protocol!=='https:'){status.textContent='El enlace debe comenzar con https://';return;}
+  if(typeof QRCode==='undefined'){status.textContent='No se pudo cargar el generador. Comprueba tu conexión e inténtalo otra vez.';return;}
+  box.innerHTML='';
+  new QRCode(box,{text:url.href,width:168,height:168,colorDark:'#17343b',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});
+  status.textContent='QR generado. Escanéalo con otro teléfono antes de imprimir.';
+});
+document.getElementById('printCard').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>

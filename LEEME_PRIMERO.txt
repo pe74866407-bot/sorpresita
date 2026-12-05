@@ -1,0 +1,27 @@
+PEDRO — EMPIEZA AQUÍ · VERSIÓN 3
+
+1. Extrae este ZIP.
+2. Abre la carpeta Un_Capitulo_Contigo_Pedro_v3 en Visual Studio Code.
+3. Abre index.html con Live Server.
+   IMPORTANTE: abre esta carpeta extraída, no la carpeta antigua que ya tenías abierta.
+   Si Live Server sigue mostrando la versión anterior, detén el servidor y vuelve a abrir
+   index.html desde esta carpeta nueva. Después pulsa Ctrl + Shift + R en el navegador.
+   Alternativa: en la terminal escribe `py -m http.server 5501`
+   y abre http://localhost:5501/
+4. En imagenes coloca portada.jpg y recuerdo-01.jpg hasta recuerdo-06.jpg.
+5. La galería muestra las seis fotografías a la vez; eliminé las flechas.
+6. En index.html busca "UNA CARTA PERSONAL" y reemplaza los tres párrafos entre corchetes con tu carta.
+7. La playlist tiene 15 tarjetas con enlaces individuales a Spotify; la pista de Frank Sinatra abre una búsqueda de YouTube subtitulada.
+8. El videoblog aparece después de la carta. Cuando tengas el video, copia el MP4 en videos/ con el nombre nuestro-dia.mp4. Si es muy pesado, usa YouTube como No listado y pega el enlace en VLOG_YOUTUBE_URL dentro de script.js.
+9. Las rosas y el shawarma son solo pequeños emojis decorativos repartidos por la página, no secciones separadas.
+10. La elección de la primera cita quedó al final de la página. Publica en GitHub Pages y usa TARJETA_QR.html para generar la tarjeta QR real.
+
+La página es un recuerdo para entregar DESPUÉS de hablar en persona.
+No hace la pregunta de noviazgo por ti: ese momento es tuyo.
+
+
+COMPROBAR QUE EL DISEÑO CARGÓ:
+Con la página abierta, visita http://localhost:5501/styles.css (cambia 5501 por el puerto que muestre Live Server).
+Si aparece un archivo largo con reglas CSS, la hoja de estilos está disponible. Si aparece 404,
+el servidor está abierto en otra carpeta o styles.css no está junto a index.html.
+El HTML ya enlaza la hoja como ./styles.css y cambia la versión de caché para evitar estilos antiguos.

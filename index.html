@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b46">
+  <meta name="description" content="Un pequeño recuerdo preparado con cariño por Pedro.">
+  <title>Un capítulo contigo ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=playlist-redesign-2">
+</head>
+<body>
+  <div class="page-progress" id="pageProgress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Entrada interactiva: toca el corazón y espera a que se abra el recuerdo -->
+  <div class="entry-screen" id="entryScreen">
+    <div class="entry-orbit orbit-one" aria-hidden="true"></div>
+    <div class="entry-orbit orbit-two" aria-hidden="true"></div>
+    <img class="entry-rose entry-rose-a" src="assets/rose-sticker.svg" alt="" aria-hidden="true">
+    <img class="entry-rose entry-rose-b" src="assets/rose-bloom.svg" alt="" aria-hidden="true">
+    <span class="entry-food entry-burger" aria-hidden="true">🍔</span>
+    <span class="entry-food entry-noodles" aria-hidden="true">🍜</span>
+    <span class="decor-emoji entry-shawarma" aria-hidden="true">🌯</span>
+    <span class="decor-emoji entry-rose-emoji" aria-hidden="true">🌹</span>
+    <span class="entry-spark entry-spark-one" aria-hidden="true">✳</span>
+    <span class="entry-spark entry-spark-two" aria-hidden="true">✦</span>
+    <div class="entry-content">
+      <span class="entry-kicker">ALGO PEQUEÑO · HECHO PARA TI</span>
+      <h1>Antes de seguir,<br><em>abre esto.</em></h1>
+      <div class="entry-heart-wrap">
+        <span class="heart-glow" aria-hidden="true"></span>
+        <button class="entry-heart-button" id="openMemory" type="button" aria-label="Abrir este recuerdo">
+          <span class="entry-heart" aria-hidden="true">♥</span>
+          <svg class="heart-progress" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="54"></circle>
+          </svg>
+        </button>
+      </div>
+      <p class="entry-instruction" id="entryInstruction" aria-live="polite">TOCA EL CORAZÓN</p>
+      <small>CON CARIÑO, PEDRITO</small>
+    </div>
+    <span class="entry-side-note">05 · 12 · 2026</span>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Volver al inicio">capítulo <span>♡</span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#momentos">Momentos</a>
+      <a href="#cancion">Playlist</a>
+      <a href="#carta">Unas palabras</a>
+      <a href="#videoblog">Videoblog</a>
+    </nav>
+    <a class="header-date" href="#final">05 / 12 / 26 <span class="live-dot"></span></a>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO: editorial moderno, sin aspecto de diapositivas -->
+    <section class="hero wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-mark"></span> PARA <span class="name-placeholder">TI</span> · DE PEDRITO</div>
+        <p class="hero-pretitle">me hacía ilusión dejarte esto :) </p>
+        <h2>Qué bonito<br>que ahora nos toque<br><em>escribir lo que viene.</em></h2>
+        <p class="hero-description">No quería que este día se quedara solamente en una pregunta. Asi que preparé esto para guardar algunas cosaitas de recuerdo .</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#momentos">Conoce este rinconcito <span>↓</span></a>
+          <span class="hero-note">SIN PRISA. HAY MUCHO POR VER.</span>
+        </div>
+        <div class="hero-sign">Pedrito <span>✳</span></div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-card">
+          <div class="photo-placeholder photo-placeholder-hero">
+            <span class="placeholder-plus">+</span>
+            <strong>UNA FOTO NUESTRA</strong>
+            <small>Cuando elijas una, ponla como <b>portada.jpg</b></small>
+          </div>
+          <img class="user-photo" src="imagenes/portada.jpeg" alt="Una fotografía especial" data-photo>
+          <div class="hero-photo-label"><span>01</span><span>UN BONITO RECUERDO</span></div>
+        </div>
+        <div class="hero-sticker sticker-rose"><img src="assets/rose-sticker.svg" alt="" aria-hidden="true"></div>
+        <div class="hero-sticker sticker-burger" aria-hidden="true">🍔</div>
+        <div class="hero-sticker sticker-star" aria-hidden="true">✳</div>
+        <div class="hero-sticker sticker-ramen"><img src="assets/ramen-cup.svg" alt="Vasito de fideos" aria-hidden="true"></div>
+        <span class="decor-emoji hero-shawarma" aria-hidden="true">🌯</span>
+        <span class="decor-emoji hero-rose-emoji" aria-hidden="true">🌹</span>
+      </div>
+      <div class="hero-bottom"><span>DESLIZA</span><span class="scroll-line"></span><span>LO DEMÁS ESTÁ MÁS ABAJO</span></div>
+    </section>
+
+    <!-- BLOQUE BREVE DE CONTEXTO -->
+    <section class="intro-band">
+      <div class="wrap intro-band-inner">
+        <span class="intro-index">A / 01</span>
+        <p>es una pagina para mostrate.<br><em>los lindos recuerdos que tenemos.</em></p>
+        <span class="intro-heart">♡</span>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE RECUERDOS: seis espacios visibles, sin flechas -->
+    <section class="moments section wrap" id="momentos">
+      <div class="section-head">
+        <div>
+          <span class="section-index">01 — NUESTROS INSTANTES</span>
+          <p class="section-script">de esos que dan ganas de repetir</p>
+          <h2>Pequeños momentos,<br><em>grandes recuerdos.</em></h2>
+        </div>
+        <div class="section-aside">Seis espacios para guardar<br>cosas que quiero recordar <span>♡</span></div>
+      </div>
+      <div class="gallery-shell">
+        <div class="gallery-track" id="galleryTrack" aria-label="Galería de seis recuerdos">
+          <article class="memory-card memory-card-main">
+            <div class="memory-image image-one">
+              <div class="photo-placeholder"><span>01</span><strong>UNA FOTO PARA GUARDAR</strong><small>imagenes/recuerdo-01.jpg</small></div>
+              <img class="user-photo" src="imagenes/recuerdo-01.jpeg" alt="Recuerdo uno" data-photo>
+              <span class="image-index">01 / 06</span>
+            </div>
+            <div class="memory-caption"><span>Un momento random</span><b>CUANDO FUIMOS A COMER DE LA NADA XD</b></div>
+          </article>
+          <article class="memory-card memory-card-lilac">
+            <div class="memory-image image-two">
+              <div class="photo-placeholder"><span>02</span><strong>ESA SONRISA</strong><small>imagenes/recuerdo-02.jpg</small></div>
+              <img class="user-photo" src="imagenes/recuerdo-02.jpeg" alt="Recuerdo dos" data-photo>
+              <span class="image-index">02 / 06</span>
+            </div>
+            <div class="memory-caption"><span>un lindo dia</span><b>EL DIA QUE TE MOSTRE SECRETOS GASTRONOMICOS</b></div>
+          </article>
+          <article class="memory-card memory-card-yellow">
+            <div class="memory-image image-three">
+              <div class="photo-placeholder"><span>03</span><strong>UN PLAN CUALQUIERA</strong><small>imagenes/recuerdo-03.jpg</small></div>
+              <img class="user-photo" src="imagenes/recuerdo-03.jpeg" alt="Recuerdo tres" data-photo>
+              <span class="image-index">03 / 06</span>
+            </div>
+            <div class="memory-caption"><span>simplemente nosotros :)</span><b>LOS REALES LIVES EN TIKTOK</b></div>
+          </article>
+          <article class="memory-card memory-card-green">
+            <div class="memory-image image-four">
+              <div class="photo-placeholder"><span>04</span><strong>OTRO RECUERDO</strong><small>imagenes/recuerdo-04.jpg</small></div>
+              <img class="user-photo" src="imagenes/recuerdo-04.jpeg" alt="Recuerdo cuatro" data-photo>
+              <span class="image-index">04 / 06</span>
+            </div>
+            <div class="memory-caption"><span>cositas nuestras</span><b>CUANDO COMPRAMOS NUESTRAS TACITAS</b></div>
+          </article>
+          <article class="memory-card memory-card-peach">
+            <div class="memory-image image-five">
+              <div class="photo-placeholder"><span>05</span><strong>ALGO QUE QUIERO REPETIR</strong><small>imagenes/recuerdo-05.jpg</small></div>
+              <img class="user-photo" src="imagenes/recuerdo-05.jpeg" alt="Recuerdo cinco" data-photo>
+              <span class="image-index">05 / 06</span>
+            </div>
+            <div class="memory-caption"><span>un lindo dia</span><b>CUANDO FUIMOS A PISCO</b></div>
+          </article>
+          <article class="memory-card memory-card-blue">
+            <div class="memory-image image-six">
+              <div class="photo-placeholder"><span>06</span><strong>Y LOS QUE FALTAN</strong><small>imagenes/recuerdo-06.jpg</small></div>
+              <img class="user-photo" src="imagenes/recuerdo-06.jpeg" alt="Recuerdo seis" data-photo>
+              <span class="image-index">06 / 06</span>
+            </div>
+            <div class="memory-caption"><span>lo mas reciente</span><b>NOSOTROS COMIENDO UN AGACHADITO</b></div>
+          </article>
+        </div>
+      </div>
+      <div class="gallery-footnote"><span>SEIS INSTANTES PARA GUARDAR</span><span>Y MUCHOS MÁS POR VENIR ♡</span></div>
+      <span class="decor-emoji moments-deco-rose" aria-hidden="true">🌹</span>
+      <span class="decor-emoji moments-deco-shawarma" aria-hidden="true">🌯</span>
+      <img class="floating-rose moments-rose" src="assets/rose-bloom.svg" alt="" aria-hidden="true">
+    </section>
+
+    <!-- PLAYLIST PERSONAL: quince canciones dedicadas a ella -->
+    <section class="music-section playlist-section" id="cancion" aria-labelledby="playlistTitle">
+      <div class="wrap playlist-wrap">
+        <div class="playlist-topline">
+          <span>02 — QUINCE CANCIONES, UN SOLO DESTINO</span>
+          <span>UNA PLAYLIST PARA TI ♡</span>
+        </div>
+
+        <div class="playlist-intro">
+          <div class="playlist-copy">
+            <p class="section-script">un pequeño soundtrack para ti</p>
+            <h2 id="playlistTitle">Hay canciones<br><em>que me llevan a ti.</em></h2>
+            <p class="playlist-message">Hay muchas canciones que me hacen pensar en ti. Te dedicaría todas; por ahora, escucha estas quince. ♡</p>
+            <div class="playlist-signoff">
+              <span class="playlist-stamp">15 CANCIONES</span>
+              <span class="playlist-signature">seleccionadas por Pedrito</span>
+            </div>
+          </div>
+
+          <div class="playlist-art" aria-hidden="true">
+            <span class="playlist-art-kicker">UNA COLECCIÓN PARA TI</span>
+            <span class="playlist-art-orbit playlist-art-orbit-one"></span>
+            <span class="playlist-art-orbit playlist-art-orbit-two"></span>
+            <div class="playlist-vinyl"><span>♡</span></div>
+            <div class="playlist-art-sticker"><small>VOL.</small><strong>01</strong></div>
+            <span class="playlist-art-caption">15 CANCIONES · UN SOLO DESTINO</span>
+            <span class="playlist-art-spark">✳</span>
+          </div>
+        </div>
+
+        <div class="playlist-board">
+          <div class="playlist-board-heading">
+            <div>
+              <span class="playlist-board-kicker">HECHAS PARA ESCUCHARSE</span>
+              <h3>Elige una canción.</h3>
+            </div>
+            <span class="playlist-board-count">15 <i>♡</i></span>
+          </div>
+          <ol class="playlist-track-grid" aria-label="Lista de quince canciones">
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/0OrlPrKwBG30Z5Mp8ZqKlr" target="_blank" rel="noopener noreferrer" style="--track-accent:#c85c78" aria-label="Escuchar Eres tú, mi corazón de Rommy Marcovich en Spotify">
+                <span class="track-number">01</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Eres tú, mi corazón</strong><small>Rommy Marcovich</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/search/Te%20Amo%20Umberto%20Tozzi%20%C2%B7%20versi%C3%B3n%20en%20espa%C3%B1ol" target="_blank" rel="noopener noreferrer" style="--track-accent:#d18d65" aria-label="Escuchar Te Amo de Umberto Tozzi · versión en español en Spotify">
+                <span class="track-number">02</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Te Amo</strong><small>Umberto Tozzi · versión en español</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/0yqRJh3K3ZKsUgUeWMBSwh" target="_blank" rel="noopener noreferrer" style="--track-accent:#9b6b83" aria-label="Escuchar Nuestro juramento de Julio Jaramillo en Spotify">
+                <span class="track-number">03</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Nuestro juramento</strong><small>Julio Jaramillo</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/5CKHWcC0BETA2SvqzQKGy1" target="_blank" rel="noopener noreferrer" style="--track-accent:#c96d67" aria-label="Escuchar Me cambiaste la vida de Río Roma en Spotify">
+                <span class="track-number">04</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Me cambiaste la vida</strong><small>Río Roma</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD" target="_blank" rel="noopener noreferrer" style="--track-accent:#ba8b54" aria-label="Escuchar Risk It All de Bruno Mars en Spotify">
+                <span class="track-number">05</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Risk It All</strong><small>Bruno Mars</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/1JoTjzRF0z2nuuIB7S6gLL" target="_blank" rel="noopener noreferrer" style="--track-accent:#9275a3" aria-label="Escuchar Until I Found You de Stephen Sanchez en Spotify">
+                <span class="track-number">06</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Until I Found You</strong><small>Stephen Sanchez</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/4xcpnnl0iEquj66PjGjbwD" target="_blank" rel="noopener noreferrer" style="--track-accent:#bb806b" aria-label="Escuchar Can’t Help Falling in Love de Elvis Presley en Spotify">
+                <span class="track-number">07</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Can’t Help Falling in Love</strong><small>Elvis Presley</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/76tGvMdmFKuiMew33ZNNA9" target="_blank" rel="noopener noreferrer" style="--track-accent:#789080" aria-label="Escuchar Lover Is a Day de Cuco en Spotify">
+                <span class="track-number">08</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Lover Is a Day</strong><small>Cuco</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/4RzncdDhXdrbF8TGYvR5Pp" target="_blank" rel="noopener noreferrer" style="--track-accent:#b76b82" aria-label="Escuchar My One and Only Love de Mon Laferte · Natalia Lafourcade · Silvana Estrada en Spotify">
+                <span class="track-number">09</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>My One and Only Love</strong><small>Mon Laferte · Natalia Lafourcade · Silvana Estrada</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track playlist-track-youtube" href="https://www.youtube.com/results?search_query=Frank%20Sinatra%20Cant%20Take%20My%20Eyes%20Off%20You%20subtitulado%20espa%C3%B1ol" target="_blank" rel="noopener noreferrer" style="--track-accent:#bd5b58" aria-label="Escuchar Can’t Take My Eyes Off You de Frank Sinatra · video subtitulado en Youtube">
+                <span class="track-number">10</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Can’t Take My Eyes Off You</strong><small>Frank Sinatra · video subtitulado</small></span>
+                <span class="track-action"><small>YOUTUBE</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/3zLQUcSUQYYDj9b2DH9D8e" target="_blank" rel="noopener noreferrer" style="--track-accent:#c58a63" aria-label="Escuchar Amor de Erick Elera en Spotify">
+                <span class="track-number">11</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Amor</strong><small>Erick Elera</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/search/Te%20quiero%20Am%C3%A9n" target="_blank" rel="noopener noreferrer" style="--track-accent:#9a806a" aria-label="Escuchar Te quiero de Amén en Spotify">
+                <span class="track-number">12</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Te quiero</strong><small>Amén</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/1licjid99qj1BFIYGb3wZC" target="_blank" rel="noopener noreferrer" style="--track-accent:#b45f75" aria-label="Escuchar Hasta donde te quiero de La Rondalla de Saltillo en Spotify">
+                <span class="track-number">13</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Hasta donde te quiero</strong><small>La Rondalla de Saltillo</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/1NOIdRR5dsszcI8ErzDBQX" target="_blank" rel="noopener noreferrer" style="--track-accent:#8e7d9c" aria-label="Escuchar Sweet de Cigarettes After Sex en Spotify">
+                <span class="track-number">14</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Sweet</strong><small>Cigarettes After Sex</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+            <li class="playlist-track-item">
+              <a class="playlist-track" href="https://open.spotify.com/track/1grQCYtIFH8yzsKNHPRfBK" target="_blank" rel="noopener noreferrer" style="--track-accent:#b17c56" aria-label="Escuchar Stand by Me de Ben E. King en Spotify">
+                <span class="track-number">15</span>
+                <span class="track-vinyl" aria-hidden="true"><span>♡</span></span>
+                <span class="track-info"><strong>Stand by Me</strong><small>Ben E. King</small></span>
+                <span class="track-action"><small>SPOTIFY</small><b>↗</b></span>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </div>
+      <span class="decor-emoji music-deco-rose" aria-hidden="true">🌹</span>
+      <span class="decor-emoji music-deco-shawarma" aria-hidden="true">🌯</span>
+    </section>
+
+    <!-- CARTA PERSONAL: reemplaza los textos entre corchetes por tu propia carta -->
+    
+<!-- CARTA PERSONAL: SOBRE INTERACTIVO -->
+<section class="letter-section" id="carta">
+  <div class="wrap letter-wrap">
+
+    <div class="letter-heading">
+      <span class="section-index">03 — UNA CARTA PARA TI</span>
+
+      <h2>Algo que quiero<br><em>decirte en privado.</em></h2>
+
+      <p class="letter-intro">
+        Hay algo que escribí especialmente para ti.
+      </p>
+
+      <img src="assets/rose-sticker.svg"
+           alt=""
+           class="letter-rose letter-rose-one"
+           aria-hidden="true">
+    </div>
+
+    <button
+      class="letter-envelope-button"
+      id="openLetter"
+      type="button"
+      aria-haspopup="dialog"
+      aria-controls="letterModal">
+
+      <span class="letter-envelope-kicker">
+        UN MENSAJE ESPECIAL PARA TI
+      </span>
+
+      <span class="letter-envelope-art" aria-hidden="true">
+        <span class="letter-envelope-paper"></span>
+        <span class="letter-envelope-back"></span>
+        <span class="letter-envelope-flap"></span>
+        <span class="letter-envelope-front"></span>
+        <span class="letter-envelope-seal">♡</span>
+      </span>
+
+      <span class="letter-envelope-hint">
+        Toca el sobre para abrir tu carta
+        <b>↗</b>
+      </span>
+
+    </button>
+
+  </div>
+</section>
+
+
+    <!-- VIDEOBLOG: este espacio mostrará el MP4 o el enlace de YouTube cuando esté listo -->
+    <section class="vlog-section" id="videoblog" aria-labelledby="vlogTitle">
+      <div class="wrap vlog-wrap">
+        <div class="vlog-topline">
+          <span>04 — VIDEOBLOG</span>
+          <span>NUESTRO DÍA EN RECUERDO ♡</span>
+        </div>
+        <div class="vlog-heading">
+          <p class="section-script">un recuerdito de tu noviecito </p>
+          <h2 id="vlogTitle">Nuestro día,<br><em>en video.</em></h2>
+        </div>
+
+        <div class="vlog-frame" id="vlogFrame">
+          <div class="vlog-placeholder" id="vlogPlaceholder">
+            <span class="vlog-status"><i></i> EN PREPARACIÓN</span>
+            <div class="vlog-reel" aria-hidden="true"><span>▶</span></div>
+            <p class="vlog-placeholder-title">Este recuerdo<br><em>va aquí.</em></p>
+            <span class="vlog-placeholder-foot">PEDRITO ♡</span>
+            <span class="vlog-frame-spark vlog-spark-one" aria-hidden="true">✳</span>
+            <span class="vlog-frame-spark vlog-spark-two" aria-hidden="true">✦</span>
+          </div>
+          <video class="vlog-media" id="vlogVideo" controls playsinline preload="metadata" hidden>
+            <source src="videos/nuestro-dia.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <iframe class="vlog-embed" id="vlogEmbed" title="Videoblog de nuestro día" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+        </div>
+        <div class="vlog-bottomline"><span>05 · 12 · 2026</span><span>PARA VOLVER A VERLO ♡</span></div>
+      </div>
+    </section>
+
+     <!-- UN PEQUEÑO PLAN INTERACTIVO -->
+    <section class="first-plan section wrap" id="plan">
+      <div class="plan-card">
+        <div class="plan-decoration plan-decoration-left"><img src="assets/rose-bloom.svg" alt="" aria-hidden="true"></div>
+        <div class="plan-decoration plan-decoration-right">✳ 🍓</div>
+        <span class="decor-emoji plan-deco-shawarma" aria-hidden="true">🌯</span>
+        <span class="section-index">05 — NUESTRA PRIMERA CITA</span>
+        <p class="section-script">ahora sí, oficialmente</p>
+        <h2>¿Qué hacemos<br><em>en nuestra primera cita?</em></h2>
+        <p class="plan-intro">Elige nuestro primer plan de novios. ♡</p>
+        <div class="plan-options" role="group" aria-label="Elige un plan">
+          <button class="plan-option" type="button" data-plan="Una hamburguesa" aria-pressed="false"><span class="plan-emoji">🍔</span><b>Hamburguesa</b><small>con papitas, obvio</small></button>
+          <button class="plan-option" type="button" data-plan="Un ajinomen" aria-pressed="false"><span class="plan-emoji">🍜</span><b>Ajinomen</b><small>en vasito y sin apuro</small></button>
+          <button class="plan-option" type="button" data-plan="Un paseo entre rosas" aria-pressed="false"><span class="plan-emoji">🌹</span><b>Un paseíto</b><small>y conversar un montón</small></button>
+        </div>
+        <p class="plan-response" id="planResponse" aria-live="polite">TU ELECCIÓN APARECERÁ AQUÍ ♡</p>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="closing-section" id="final">
+      <div class="closing-inner wrap">
+        <div class="closing-symbols" aria-hidden="true"><span>✳</span><span>♡</span><span>✳</span></div>
+        <h2>Lo bonito<br><em>todavía está por venir.</em></h2>
+        <p class="closing-message">Gracias por estar aquí y por dejarme compartir este pequeño recuerdo contigo. Lo demás prefiero vivirlo a tu lado, paso a paso.</p>
+        <div class="closing-signature">Pedro <span>♡</span></div>
+        <button class="back-to-top" id="backToTop" type="button">VOLVER AL PRINCIPIO ↑</button>
+      </div>
+      <img src="assets/rose-bloom.svg" class="closing-rose closing-rose-left" alt="" aria-hidden="true">
+      <img src="assets/rose-sticker.svg" class="closing-rose closing-rose-right" alt="" aria-hidden="true">
+      <span class="decor-emoji closing-deco-shawarma" aria-hidden="true">🌯</span>
+    </section>
+
+   
+
+  </main>
+
+  <footer class="site-footer wrap"><span>HECHO CON CARIÑO · PEDRO</span><span>05 · 12 · 2026 <b>♡</b></span></footer>
+  
+<!-- CARTA ABIERTA: VENTANA SOBRE LA PAGINA -->
+<div class="letter-modal" id="letterModal" aria-hidden="true">
+
+  <!-- Fondo borroso: tocar aquí cierra la carta -->
+  <div class="letter-modal-backdrop" data-close-letter></div>
+
+  <!-- Hoja de la carta -->
+  <article
+    class="letter-note letter-modal-sheet"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="letterModalTitle"
+    tabindex="-1">
+
+    <button
+      class="letter-modal-close"
+      id="closeLetter"
+      type="button"
+      aria-label="Cerrar carta">
+      ×
+    </button>
+
+    <div class="letter-note-top">
+      <span>UNA CARTA PERSONAL</span>
+      <span>♡</span>
+    </div>
+
+    <p class="letter-salute" id="letterModalTitle">
+      Holi Bonita
+    </p>
+
+    <!-- AQUI ESCRIBIRAS TODA TU CARTA -->
+    <div class="letter-text">
+
+      <p>
+        Si estás leyendo esto es porque me dijiste que síiiiiii :D jaja. No quería que este día se quedara solo en los regalitos y por eso te hice esta página, para que el recuerdo de este día quede para siempre aquí, pero más que nada para que sepas lo importante que eres para mí, preciosa.
+      </p>
+
+      <p>
+        ​Cuando te conocí nunca imaginé que te convertirías en alguien tan importante para mí. Cuando te vi, lo primero que pensé fue: "Qué linda es esa chica". 🫠 Luego recordé todo lo que Eri hablaba de ti y pensaba que no tenías nada especial, que eras una más del montón, y no me ilusioné contigo por más que me parecieras bonita. El tiempo pasó y luego de ese día, cuando te veía pasar, me seguías pareciendo linda, pero no tenía interés en tener algo contigo más que una amistad.
+      </p>
+
+      <p>
+        Y cuando los astros se alinearon XD jajaja, sin darme cuenta pasaron los días y cierto día que Eri me dice para jugar Free con su amiga Yami fue que empecé a conocerte más jaja. Cuando recién te empecé a conocer, fuiste quitándome esos pensamientos que tenía sobre ti y fui viendo cómo eras en realidad. Me di cuenta de que en realidad eras una buena chica que tuvo que pasar por muchas cosas :c, pero que eras una buena persona que no estaba metida en cosas malas. Pasó más tiempo y vi que teníamos muchas cosas en común, que eras igual de loca que yo, que sí entendías mi retraso jajaja y me entendías en cosas que muchos no me entienden. Fue en esos momentos en los que, sin darme cuenta, me fui enamorando de ti, de la mujer que iba conociendo. Me enamoré de tu risa, de tu cabello liso, de tu forma de vestir, tu forma de ver las cosas, de tus lindos ojitos redonditos, de la forma en como me molestabas... de tantas cosas, pero que se me hacían lindas porque eran parte de ti. Me enamoré de esa chica rara que me entiende más que nadie, que es la mujer en quien más confío.
+      </p>
+
+
+      <p>
+        ​Nunca pensé que terminaría amándote tanto y que tendría algo súper lindo contigo, pero creo que el amor llega cuando dejas de buscarlo. Antes de ti mi vida se sentía gris; ya no esperaba nada de nadie ni quería volver a sentir algo por otra persona, solo quería hacer hora en la uni y distraerme para no pensar las cosas y no sentirme solo. Pero tú llegaste y me diste tu compañía, tu comprensión; me escuchaste, me acompañaste, me entendiste y me trataste como nadie me había tratado. Ahí supe que eras la chica que siempre había esperado, y fuiste más de lo que yo esperaba. Por eso me enamoré tan rápido de ti, porque conectamos muy bien y nos entendimos tan rápido el uno al otro que en poco tiempo ya teníamos algo.
+      </p>
+
+
+      <p>
+        Y si te digo todo esto es porque, al igual que a ti, a mí también me gusta recordar cómo fueron pasando las cosas, cómo el tiempo fue el que puso todo en su lugar e hizo que las cosas sucedan cuando debieron suceder. Agradezco que todo haya pasado como pasó; no cambiaría nada de todo lo que viví contigo. Es lo que intento hacerte ver en esta página: desde el primer día quise guardar recuerdos de los momentos que pasábamos juntos, porque yo también amo recordar todo eso y recordar que siempre tuve a la mujer indicada a mi lado, pero solo me faltaba conocerla más y ya.
+      </p>
+
+      <p>
+        La verdad, bonita, en serio agradezco tenerte en mi vida. Gracias por todo lo que haces por mí, gracias por ser tú. Las palabras nunca me alcanzarán para expresar cuánto te amo. Quizás la vida se nos llegue a poner difícil, pero sé que podremos pasar todos esos momentos porque en serio quiero que solo seas tú la única con la que llegue lejos en la vida. No sé qué más decirte, solo cuánto te quiero, te amo, te aprecio. Todo lo lindo que siento es para ti, mi princesita. En serio gracias por hacerme feliz :) Te amo un montón, no tienes idea de cuánto.
+      </p>
+
+      <p>
+​No encontraba una forma linda y creativa de pedirte que seas mi novia; quería resaltar y hacer algo que nadie haya hecho antes por ti, eso hizo que me demoré, pero quiero que sepas que nunca tuve la idea de jugar contigo ni quererte para un rato. Jaja, desde que nos besamos quería oficializar contigo, solo que quería que sea especial, y qué bien que justo fue en Pisco para que te sientas cómoda en tus tierras jahajaja. Dejando eso de lado, espero hoy te la hayas pasado bien y yo haya podido hacer que este día también sea muy lindo para ti. Sé que quizás no sea un ramo buchón XDD ni esas cosas bien caras, pero lo hago con amor para ti. Espero te guste mi regalo. Te amo mucho, mi bonita
+      </p>
+
+    </div>
+
+    <div class="letter-note-bottom">
+      <span>Con muchísimo cariño,</span>
+      <strong>Pedro <i>♡</i></strong>
+    </div>
+
+  </article>
+</div>
+
+  <script src="script.js"></script>
+  
+<script>
+(() => {
+  const sobre = document.getElementById("openLetter");
+  const ventana = document.getElementById("letterModal");
+  const cerrar = document.getElementById("closeLetter");
+
+  if (!sobre || !ventana || !cerrar) {
+    console.error("No se encontraron los elementos de la carta.");
+    return;
+  }
+
+  let posicionAnterior = 0;
+  let estilosAnteriores = {};
+
+  function abrirCarta() {
+    if (ventana.classList.contains("is-open")) return;
+
+    posicionAnterior = window.scrollY;
+
+    ["position", "top", "left", "right", "width", "overflow"]
+      .forEach(propiedad => {
+        estilosAnteriores[propiedad] = document.body.style[propiedad];
+      });
+
+    Object.assign(document.body.style, {
+      position: "fixed",
+      top: `-${posicionAnterior}px`,
+      left: "0",
+      right: "0",
+      width: "100%",
+      overflow: "hidden"
+    });
+
+    ventana.classList.add("is-open");
+    ventana.setAttribute("aria-hidden", "false");
+
+    cerrar.focus({ preventScroll: true });
+  }
+
+  function cerrarCarta() {
+    if (!ventana.classList.contains("is-open")) return;
+
+    ventana.classList.remove("is-open");
+    ventana.setAttribute("aria-hidden", "true");
+
+    Object.assign(document.body.style, estilosAnteriores);
+
+    window.scrollTo(0, posicionAnterior);
+    sobre.focus({ preventScroll: true });
+  }
+
+  sobre.addEventListener("click", abrirCarta);
+  cerrar.addEventListener("click", cerrarCarta);
+
+  ventana.addEventListener("click", evento => {
+    if (
+      evento.target === ventana ||
+      evento.target.hasAttribute("data-close-letter")
+    ) {
+      cerrarCarta();
+    }
+  });
+
+  document.addEventListener("keydown", evento => {
+    if (evento.key === "Escape") {
+      cerrarCarta();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
